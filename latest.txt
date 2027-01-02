@@ -1,0 +1,32 @@
+24366e00eda41255aed9531ab732cb37d2682d4c342a59471acdaf176c6aed3cdc73301f363b804d919d85c08bb678eec8a5907ddb9cc4f06678673eac653508
+{
+  "version": "0.5.6",
+  "notes": "Koi has a new typeface. Everything stays where it was, and Greek now matches the rest too.\nOn a Mac, the install window no longer says that Apple hasn’t checked Koi. It has.",
+  "programs": {
+    "linux-x86_64-deb": {
+      "file": "Koi-0.5.6-linux-x86_64-deb.bin",
+      "size": 27373748,
+      "sha256": "e17f41cfed02fb39fe61c439cbca7204c781e52f2482836ed88e3558516da6f1"
+    },
+    "linux-x86_64-rpm": {
+      "file": "Koi-0.5.6-linux-x86_64-rpm.bin",
+      "size": 31069928,
+      "sha256": "df730227277b5bc6c5a01141f0f3df82fb542d5ae94f5b6c620ed7c6988e8bd5"
+    },
+    "macos-aarch64": {
+      "file": "Koi-0.5.6-macos-aarch64.bin",
+      "size": 29184364,
+      "sha256": "c3dc5720d338e4a568494c338b28d4aa6cc786d837b63f2c1d4c27ad4cab3d63"
+    },
+    "macos-x86_64": {
+      "file": "Koi-0.5.6-macos-x86_64.bin",
+      "size": 30953453,
+      "sha256": "d78f6f19dfeb1e681dac9776159d592ac51e646096c47d893766e81bf37d3860"
+    },
+    "windows-x86_64": {
+      "file": "Koi-0.5.6-windows-x86_64.bin",
+      "size": 27101354,
+      "sha256": "130b88e9ca5572c7cc341d15b672c7c12ccbfe2347f9cb1c471d8bbafc074cf2"
+    }
+  }
+}
